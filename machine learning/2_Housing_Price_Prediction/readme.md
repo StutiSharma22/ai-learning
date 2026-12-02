@@ -100,22 +100,8 @@ Additional statistical analysis is performed to evaluate Linear Regression assum
 - Interpretation of regression coefficients and statistical significance.
 - HC3 heteroscedasticity-robust standard errors.
 
-## 6. Key Statistical Findings
 
-An OLS regression analysis using robust HC3 standard errors produced the following results:
-
-| Metric | Result |
-|---|---:|
-| Observations | 15,967 |
-| Predictors | 7 |
-| R-squared | 0.592 |
-| Adjusted R-squared | 0.592 |
-
-The model explains approximately 59.2% of the variation in median house values on the dataset used for this analysis.
-
-HC3 robust standard errors are used to obtain more reliable statistical inference in the presence of potential heteroscedasticity.
-
-## 7. Project Learnings
+## 6. Project Learnings
 
 Through this project, I am developing a deeper understanding of:
 
@@ -128,7 +114,7 @@ Through this project, I am developing a deeper understanding of:
 - Heteroscedasticity and robust standard errors.
 - Statistical interpretation of regression results.
 
-## 8. Conclusion
+## 7. Conclusion
 
 This project explores an end-to-end regression workflow for California housing price prediction.
 
